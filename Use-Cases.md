@@ -1,4 +1,11 @@
-Welcome to the med_keeper wiki!
 * Перенос на другой телефон
 * Export & Import - resources
 * Уникальные filename - это плохо, лучше делать unique filename с учётом какой-то даты + displayName для показа юзеру
+* * :x: Высока вероятность - При отправке Файла куда-то, будет показываться Настоящие имя файла и displayName выглядит уже как Костыль, а не ОК.
+* Переименовать record.file (например опечатка)
+
+
+
+:x:
+
+:heavy_check_mark:
